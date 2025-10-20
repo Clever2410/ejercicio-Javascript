@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 5 - Ejercicios JS</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h1 class="titulo">Tarea 5 - Ejercicios JavaScript</h1>
+        <script>
+        document.write("<h2>Ejercicio N°1</h2>")
+
+        // Declara variables con tu nombre, edad y ciudad usando let y const
+        const nombre = "Edgar Clever";
+        const ciudad = "Guayaramerín - Beni - Bolivia";
+        let edad = 23;
+        document.write(`<h3>1.Declara variables con tu nombre, edad y ciudad usando let y const</h3>Nombre: ${nombre}, <br> Edad: ${edad}, <br> Ciudad: ${ciudad}<hr>`)
+        
+        // Crea variables de diferentes tipos: string, number, boolean, null y undefined
+        let cadena = "JavaScript"
+        let numeros = 1994
+        let booleanos = true
+        let nulo = null
+        let indefinido
+
+        document.write(`<h3>2. Crea variables de diferentes tipos: string, number, boolean, null y undefined</h3><strong>Cadena</strong>: ${cadena}, <strong>Numero</strong>:${numeros}, <br><strong>Booleano</strong>:${booleanos}, <strong>Nulo</strong>:${nulo}, <strong>Indefinido</strong>: ${indefinido}<hr>`)
+        
+        // Convierte un string numérico a número y viceversa
+        let textoNum = "50";
+        let numConvertido = Number(textoNum);
+        let num = 25;
+        let textoConvertido = String(num);
+        document.write(`<h3>3. Convierte un string numérico a número y viceversa</h3>"${textoNum}" → ${numConvertido} | ${num} → "${textoConvertido}"<hr>`);
+
+        // Crea una calculadora simple que sume, reste, multiplique y divida dos números
+        let a = 10, b = 5;
+        document.write(`<h3>4. Crea una calculadora simple que sume, reste, multiplique y divida dos números</h3>
+        Suma: ${a+b} <br>Resta: ${a-b} <br>Multiplicación: ${a*b} <br>División: ${a/b}<hr>`);
+
+        // Calcula el área de un círculo dado su radio (usa Math.PI)
+        let radio = 7;
+        let area = Math.PI * radio**2;
+        document.write(`<h3>5. Calcula el área de un círculo dado su radio (usa Math.PI)</h3>Radio: ${radio} → Área: ${area.toFixed(2)}<hr>`);
+
+        // Determina si un número es par o impar usando el operador módulo (%)
+        let numeroTest = 12;
+        document.write(`<h3>6. Determina si un número es par o impar usando el operador módulo (%)</h3>${numeroTest} es ${numeroTest%2===0?'par':'impar'}<hr>`);
+
+        // Verifica si un número es positivo, negativo o cero
+        let valor = -3;
+        let tipo = valor > 0 ? "positivo" : valor < 0 ? "negativo" : "cero";
+        document.write(`<h3>7. Verifica si un número es positivo, negativo o cero</h3>${valor} es ${tipo}<hr>`);
+
+        // Determina si una persona es mayor de edad (18 años o más)
+        let edadPersona = 17;
+        document.write(`<h3>8. Determina si una persona es mayor de edad (18 años o más)</h3>${edadPersona >= 18 ? "Es mayor de edad" : "Es menor de edad"}<hr>`);
+
+        // Crea un programa que determine el día de la semana según un número del 1 al 7
+        let dia = 3;
+        let dias = ["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
+        document.write(`<h3>9. Crea un programa que determine el día de la semana según un número del 1 al 7</h3>${dia}: ${dias[dia-1]}<hr>`);
+
+        // Verifica si un año es bisiesto
+        let año = 2024;
+        let bisiesto = (año%4===0 && año%100!==0) || (año%400===0);
+        document.write(`<h3>10. Verifica si un año es bisiesto</h3>${año} ${bisiesto?"es":"no es"} bisiesto<hr>`);
+
+        // Imprime los números del 1 al 10 usando un bucle for
+        document.write("<h3>11. Imprime los números del 1 al 10 usando un bucle for</h3>");
+        for(let i=1;i<=10;i++) document.write(i+" ");
+        document.write("<hr>");
+
+        // Imprime los números pares del 0 al 20
+        document.write("<h3>12. Imprime los números pares del 0 al 20</h3>");
+        for(let i=0;i<=20;i+=2) document.write(i+" ");
+        document.write("<hr>");
+
+        // Crea una tabla de multiplicar de un número dado
+        let n = 5;
+        document.write(`<h3>13. Crea una tabla de multiplicar de un número dado ${n}</h3>`);
+        for(let i=1;i<=10;i++) document.write(`${n} x ${i} = ${n*i}<br>`);
+        document.write("<hr>");
+
+        // Suma todos los números del 1 al 100
+        let suma = 0;
+        for(let i=1;i<=100;i++) suma += i;
+        document.write(`<h3>14. Suma todos los números del 1 al 100</h3>Resultado: ${suma}<hr>`);
+
+        // Imprime un patrón de asteriscos en forma de triángulo
+        document.write("<h3>15. Triángulo de asteriscos</h3>");
+        for(let i=1;i<=5;i++) document.write("*".repeat(i)+"<br>");
+        document.write("<hr>");
+
+        // Cuenta cuántas vocales tiene una palabra
+        let palabra = "computadora";
+        let cantVocales = palabra.match(/[aeiou]/gi).length;
+        document.write(`<h3>16. Cuenta cuántas vocales tiene una palabra</h3>${palabra} tiene ${cantVocales} vocales<hr>`);
+
+        // Invierte una cadena de texto (ejemplo: "hola" → "aloh")
+        let texto = "hola";
+        let invertido = texto.split("").reverse().join("");
+        document.write(`<h3>17. Invierte una cadena de texto (ejemplo: "hola" → "aloh")</h3>${texto} → ${invertido}<hr>`);
+
+        // Verifica si una palabra es un palíndromo
+        let palabra2 = "reconocer";
+        let esPalindromo = palabra2 === palabra2.split("").reverse().join("");
+        document.write(`<h3>18. Verifica si una palabra es un palíndromo</h3>${palabra2} ${esPalindromo?"es":"no es"} palíndromo<hr>`);
+
+        // Convierte la primera letra de cada palabra a mayúscula
+        let frase = "Este es un ejemplo";
+        let capitalizada = frase.split(" ").map(p=>p.charAt(0).toUpperCase()+p.slice(1)).join(" ");
+        document.write(`<h3>19. Convierte la primera letra de cada palabra a mayúscula</h3>${capitalizada}<hr>`);
+
+        // Cuenta cuántas palabras tiene una fraseCuenta cuántas palabras tiene una frase
+        let oracion = "Guayaramerin tierra hermosa";
+        let numPalabras = oracion.trim().split(/\s+/).length;
+        document.write(`<h3>20. Cuenta cuántas palabras tiene una frase</h3>${numPalabras} palabras<hr>`);
+
+        // Crea un array con 5 números y muestra el mayor y el menor
+        let numer = [3, 9, 1, 7, 5];
+        document.write(`<h3>21. Crea un array con 5 números y muestra el mayor y el menor</h3>Mayor: ${Math.max(...numer)}, Menor: ${Math.min(...numer)}<hr>`);
+
+        // Suma todos los elementos de un array
+        let sumaArr = numeros.reduce((a,b)=>a+b,0);
+        document.write(`<h3>22. Suma todos los elementos de un array</h3>${sumaArr}<hr>`);
+
+        // Crea un nuevo array con el doble de cada número de un array original
+        let doble = numeros.map(n=>n*2);
+        document.write(`<h3>23. Crea un nuevo array con el doble de cada número de un array original</h3>${doble.join(", ")}<hr>`);
+
+        // Elimina los elementos duplicados de un array
+        let repetidos = [1,2,3,2,1,4];
+        let sinDup = [...new Set(repetidos)];
+        document.write(`<h3>24. Elimina los elementos duplicados de un array</h3>${sinDup.join(", ")}<hr>`);
+
+        // Ordena un array de números de menor a mayor
+        let desordenado = [7,3,9,2,6];
+        desordenado.sort((a,b)=>a-b);
+        document.write(`<h3>25. Ordena un array de números de menor a mayor</h3>${desordenado.join(", ")}<hr>`);
+        </script>
+</body>
+</html>
